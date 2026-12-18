@@ -1,0 +1,17 @@
+{
+  "name": "rtl-store-opening-closing-checklist",
+  "displayName": "Bộ Checklist mở ca, đóng ca và kiểm quỹ tiền mặt tại cửa hàng bán lẻ",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/rtl-store-opening-closing-checklist",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Bộ Checklist mở ca, đóng ca và kiểm quỹ tiền mặt tại cửa hàng bán lẻ - Chuẩn hóa quy trình vận hành hàng ngày tại điểm bán lẻ gồm kiểm tra vệ sinh | AI Skill Bán lẻ & Chuỗi cung ứng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill rtl-store-opening-closing-checklist cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho rtl-store-opening-closing-checklist"
+  ]
+}
